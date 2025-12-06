@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bunny Studio - Cart</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="logo">Bunny Studio</div>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="track-record.html">Track Record</a>
+      <a href="promos.html">Promotions</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html" class="active">Cart</a>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="section-header">
+      <h2>Your Cart</h2>
+      <p>Review your selected services before checkout.</p>
+    </div>
+
+    <div class="card" id="cartContainer">
+      <div id="cartItems"></div>
+      <p id="cartTotal"><strong>Total:</strong> $0</p>
+
+      <a href="checkout.html" class="btn primary-btn" id="checkoutBtn">
+        Go to Checkout
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Bunny Glow Studio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

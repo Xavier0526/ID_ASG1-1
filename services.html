@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bunny Studio - Services</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="logo">Bunny Studio</div>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="track-record.html">Track Record</a>
+      <a href="promos.html">Promotions</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="services" class="section">
+  <div class="section-header">
+    <h2>Our Services</h2>
+    <p>What we can create for your brand.</p>
+  </div>
+
+  <div class="services-grid">
+    <article class="card service-card">
+      <h3>Website Design</h3>
+      <p>Responsive, modern and cute websites that look great on all devices.</p>
+      <button
+        class="btn secondary-btn add-to-cart"
+        data-name="Website Design"
+        data-price="800"
+      >
+        Add to Cart
+      </button>
+    </article>
+
+    <article class="card service-card">
+      <h3>Branding Pack</h3>
+      <p>Logos, color palettes and social media templates for a consistent identity.</p>
+      <button
+        class="btn secondary-btn add-to-cart"
+        data-name="Branding Pack"
+        data-price="500"
+      >
+        Add to Cart
+      </button>
+    </article>
+
+    <article class="card service-card">
+      <h3>Illustrations</h3>
+      <p>Custom bunny-style characters and icons to make your site unforgettable.</p>
+      <button
+        class="btn secondary-btn add-to-cart"
+        data-name="Illustrations"
+        data-price="350"
+      >
+        Add to Cart
+      </button>
+    </article>
+
+    <article class="card service-card">
+      <h3>Landing Pages</h3>
+      <p>High-converting landing pages for promos, launches or events.</p>
+      <button
+        class="btn secondary-btn add-to-cart"
+        data-name="Landing Page"
+        data-price="400"
+      >
+        Add to Cart
+      </button>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-header">
+    <h2>Featured Bunny Items</h2>
+    <p>Adorable designs you can add to your cart.</p>
+  </div>
+
+  <div class="product-grid">
+    <article class="product-card">
+      <img src="Image/bunny mug.jpg" alt="bunny mug">
+      <h3>Bunny Mug</h3>
+      <p class="product-price">$9.90</p>
+      <div class="product-buttons">
+        <button
+          class="btn btn-add add-to-cart"
+          data-name="Bunny Mug"
+          data-price="9.90"
+        >
+          Add to Cart
+        </button>
+        <button class="btn btn-remove">
+          Remove
+        </button>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <img src="Image/bunny-shirt.jpg" alt="Bunny t-shirt">
+      <h3>Bunny T-Shirt</h3>
+      <p class="product-price">$19.90</p>
+      <div class="product-buttons">
+        <button
+          class="btn btn-add add-to-cart"
+          data-name="Bunny T-Shirt"
+          data-price="19.90"
+        >
+          Add to Cart
+        </button>
+        <button class="btn btn-remove">
+          Remove
+        </button>
+      </div>
+    </article>
+  </div>
+</section>
+
+  <footer class="site-footer">
+    <p>© 2025 Bunny Studio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

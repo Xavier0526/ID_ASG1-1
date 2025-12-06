@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bunny Studio - Promotions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="logo">Bunny Studio</div>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="track-record.html">Track Record</a>
+      <a href="promos.html" class="active">Promotions</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <main>
+  <section class="section">
+    <div class="section-header">
+      <h2>Current Promotions</h2>
+      <p>Use a promo code to get a special discount on your Bunny Studio project.</p>
+    </div>
+
+    <div class="promos-layout">
+      <div class="promo-list">
+        <article class="card">
+          <h3>BUNNY10</h3>
+          <p>10% off your first project with us.</p>
+        </article>
+        <article class="card">
+          <h3>GLOW20</h3>
+          <p>20% off the Glow Up Bundle package.</p>
+        </article>
+        <article class="card">
+          <h3>STUDENT15</h3>
+          <p>15% off the Student Starter package.</p>
+        </article>
+      </div>
+
+      <div class="card promo-code">
+        <label for="promoInput">Have a promo code?</label>
+        <input
+          id="promoInput"
+          type="text"
+          placeholder="Try BUNNY10, GLOW20, STUDENT15"
+        >
+        <button
+          id="promoBtn"
+          class="btn primary-btn"
+          type="button"
+        >
+          Apply Code
+        </button>
+
+        <p id="promoMessage" class="promo-message"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2025 Bunny Studio</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
